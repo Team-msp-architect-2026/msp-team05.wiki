@@ -24,7 +24,7 @@ Error: 409 EMAIL_ALREADY_EXISTS
 ### 로그인
 ```
 POST /api/auth/login
-Body: { "email", "passwd" }    ← "password" 아님 주의
+Body: { "email", "passwd" }    
 Response 200: { "data": { "accessToken", "refreshToken", "expiresIn": 3600 } }
 Error: 401 INVALID_CREDENTIALS
 ```
